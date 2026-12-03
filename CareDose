@@ -1,1 +1,34 @@
 
+# CareDose - Medication Management System
+
+## About
+CareDose is a web-based medication management
+system designed for old-age homes.
+
+## Features
+- Admin Dashboard
+- Patient Management
+- Medicine Management
+- Medication Schedule
+- Caregiver Dashboard
+- Medication Reports
+
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
+- Browser Local Storage
+
+## Installation
+1. Download or clone this repository.
+2. Open the CareDose folder in VS Code.
+3. Open index.html using Live Server.
+
+## Purpose
+College academic project demonstrating
+medication management for elderly residents.
+
+## Disclaimer
+This is an educational prototype and is not
+intended for real clinical medication management.
+
